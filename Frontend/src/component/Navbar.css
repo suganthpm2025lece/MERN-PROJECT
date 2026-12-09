@@ -1,0 +1,41 @@
+
+* {
+  box-sizing: border-box;
+}
+
+nav {
+  width: 100%;
+  background-color: #bf513f;
+  padding: 8px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+
+.list a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  background-color: #145526;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.list a:hover {
+  background-color: #0e401e;
+}

@@ -1,0 +1,46 @@
+.ai-chat {
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.ai-chat h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.ai-chat-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.ai-chat-controls textarea {
+  width: 178px;
+  height: 43px;
+  resize: both;
+  font: inherit;
+}
+
+.ai-chat-controls select {
+  height: 25px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.ai-chat-submit {
+  height: 27px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #171717;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ai-chat-response {
+  margin-top: 8px;
+}

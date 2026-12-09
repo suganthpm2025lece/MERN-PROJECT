@@ -1,0 +1,142 @@
+.todo-page {
+  min-height: calc(100vh - 100px);
+  padding: 16px 12px;
+  background: #f8fafc;
+  color: #222;
+}
+
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.todo-form label {
+  color: #666;
+  font-size: 14px;
+}
+
+.todo-input {
+  width: min(100%, 380px);
+  min-height: 34px;
+  border: 1px solid #d7d7d7;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.todo-input:focus-visible {
+  border-color: #e76f51;
+  box-shadow: 0 0 0 2px #e76f5133;
+}
+
+.todo-submit {
+  min-height: 28px;
+  padding: 3px 12px;
+  border: 0;
+  background: #e76f51;
+  color: #fff;
+  box-shadow: none;
+}
+
+.todo-submit:hover {
+  background: #d85e43;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.todo-page .todo-card {
+  min-height: 90px;
+  overflow: visible;
+  border: 0;
+  border-bottom: 1px solid #dedede;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+  color: #222;
+}
+
+.todo-page .todo-card-content {
+  display: flex;
+  min-height: 90px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 8px;
+}
+
+.todo-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+.todo-page .todo-action-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  background: #f7f1f0;
+  color: #c58f83;
+}
+
+.todo-page .todo-action-button:hover {
+  background: #efe1de;
+  color: #8d5d54;
+}
+
+.todo-page .todo-actions .todo-action-button:first-child {
+  background: #e8f1ff;
+  color: #2563eb;
+}
+
+.todo-page .todo-actions .todo-action-button:first-child:hover {
+  background: #d5e5ff;
+}
+
+.todo-page .todo-actions .todo-action-button:last-child {
+  background: #fff0ef;
+  color: #dc2626;
+}
+
+.todo-page .todo-actions .todo-action-button:last-child:hover {
+  background: #ffe0de;
+}
+
+.todo-task {
+  flex: 1;
+  text-align: right;
+  font-size: 15px;
+}
+
+.todo-page .todo-status {
+  min-height: 26px;
+  padding: 3px 10px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.todo-page .todo-status.is-completed {
+  background: #15803d;
+}
+
+.todo-page .todo-status.is-in-progress {
+  background: #c2410c;
+}
+
+@media (max-width: 480px) {
+  .todo-page .todo-card-content {
+    gap: 8px;
+    padding-right: 2px;
+    padding-left: 2px;
+  }
+
+  .todo-page .todo-status {
+    padding: 3px 7px;
+    font-size: 11px;
+  }
+}
